@@ -24,8 +24,8 @@
 
 ## 💼 Experience
 
-**Systems Limited** — D365 F&O Technical Intern · Jun 2026 – present
-**UniVenture Solutions** — ERPNext consultant, then trainee developer · Jul 2024 – Sep 2025
+- **Systems Limited** — D365 F&O Technical Intern · Jun 2026 – present
+- **UniVenture Solutions** — ERPNext consultant, then trainee developer · Jul 2024 – Sep 2025
 
 ---
 
