@@ -5,7 +5,6 @@ Ahmed Rustam — Microsoft Dynamics 365 F&O Technical Developer
 arckx@github:~$ cat role.txt
 Technical Intern @ Systems Limited (Jun 2026 - present)
 Before: Associate Techno-Functional Consultant @ UniVenture Solutions (Oct 2024 - Sep 2025)
-BS Software Engineering, University of Haripur, 2022
 
 arckx@github:~$ ls skills/
 xpp  d365-fo  dmf  sysoperation  ssrs  erpnext  python  javascript  sql  jinja  git

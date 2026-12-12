@@ -9,7 +9,6 @@ I build and extend D365 Finance & Operations solutions. Before that: over a year
 | 🏢 **Now** | D365 F&O Technical Intern, Systems Limited (June 2026 – present) |
 | 🏢 **Before** | Associate Techno-Functional Consultant, UniVenture Solutions (2024 – 2025) |
 | 💻 **Stack** | X++, D365 F&O, SQL, Python, JavaScript, Jinja, Git |
-| 🎓 **Study** | BS Software Engineering, University of Haripur, 2022 |
 | 📍 **Location** | Haripur, Pakistan |
 | 📫 **Contact** | [work.ahmedrustam@gmail.com](mailto:work.ahmedrustam@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmedrustam) |
 

@@ -21,7 +21,6 @@ X++ · data entities · SysOperation batch · SSRS reports
 ![SSRS](https://img.shields.io/badge/SSRS-CC2927?style=for-the-badge)
 ![ERPNext](https://img.shields.io/badge/Frappe%20%2F%20ERPNext-0089FF?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
@@ -51,7 +50,7 @@ X++ · data entities · SysOperation batch · SSRS reports
 
 <div align="center">
 
-🎓 BS Software Engineering, University of Haripur · 2022 &nbsp;|&nbsp; 📍 Haripur, Pakistan
+📍 Haripur, Pakistan
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Arckx&show_icons=true&hide_title=true&hide_rank=true&theme=default)
 
